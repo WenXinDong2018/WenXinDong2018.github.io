@@ -12,7 +12,6 @@
    */
   const select = (el, all = false) => {
     el = el.trim()
-    console.log("select", el)
     if (all) {
       return [...document.querySelectorAll(el)]
     } else {
@@ -48,45 +47,6 @@
   on('click', '.burger', function(e) {
     burgerMenu.classList.toggle('active');
   })
-
-  /**
-   * Porfolio isotope and filter
-   */
-  window.addEventListener('load', () => {
-    console.log("load")
-    let portfolioContainer = select('#portfolio-grid');
-    if (portfolioContainer) {
-      let portfolioIsotope = new Isotope(portfolioContainer, {
-        itemSelector: '.item',
-      });
-
-      let portfolioFilters = select('#filters a', true);
-
-      on('click', '#filters a', function(e) {
-        e.preventDefault();
-        portfolioFilters.forEach(function(el) {
-
-          el.classList.remove('active');
-        });
-        this.classList.add('active');
-        portfolioIsotope.arrange({
-          filter: this.getAttribute('data-filter')
-        });
-        portfolioIsotope.on('arrangeComplete', function() {
-          AOS.refresh()
-        });
-      }, true);
-
-      portfolioIsotope.arrange({
-        filter: '.publication'
-      });
-      portfolioIsotope.on('arrangeComplete', function() {
-        AOS.refresh()
-      });
-    }
-
-
-  });
 
   /**
    * Testimonials slider

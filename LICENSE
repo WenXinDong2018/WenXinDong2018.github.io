@@ -1,0 +1,37 @@
+Copyright (c) 2021–2026 WenXin Dong
+
+This repository contains two kinds of material, licensed separately.
+
+--------------------------------------------------------------------------
+1. ARTWORK AND PHOTOS — ALL RIGHTS RESERVED
+--------------------------------------------------------------------------
+
+All images in assets/img/ (artwork, illustrations, sketches, and photos),
+except favicon.png and apple-touch-icon.png, are
+© 2021–2026 WenXin Dong. All rights reserved.
+
+No license is granted to use these images. You may not copy, reproduce,
+redistribute, repost, modify, sell, print, or create derivative works from
+them, or use them to train, fine-tune, or evaluate any artificial
+intelligence or machine learning system, without prior written permission
+from WenXin Dong.
+
+The fact that these files are publicly viewable on this website or in this
+repository does not grant any rights to use them.
+
+For permission requests, contact WenXin Dong via
+https://www.linkedin.com/in/wenxindong/
+
+--------------------------------------------------------------------------
+2. WEBSITE CODE
+--------------------------------------------------------------------------
+
+The HTML, CSS, and JavaScript are based on the "MyPortfolio" template by
+BootstrapMade (https://bootstrapmade.com/), used under the BootstrapMade
+license: https://bootstrapmade.com/license/
+
+Third-party libraries in assets/vendor/ (Bootstrap, Bootstrap Icons, AOS,
+Swiper, Isotope, etc.) remain under their respective licenses.
+
+The Kalam font in Kalam/ is licensed under the SIL Open Font License; see
+Kalam/OFL.txt.
